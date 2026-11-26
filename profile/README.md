@@ -35,7 +35,7 @@ Our custom platform and ecosystem are built using modern web and game developmen
 ### 👥 Organization Leadership
 * **Founder & Director:** [@lilman110200](https://github.com/lilman110200)
 * **Vice Director:** `@thedivinemisfortune`
-* **Head Admin / Dean of Students:** `Niyla0221`
+* **Dean of Students:** `Niyla0221`
 
 ---
 
